@@ -1,0 +1,6 @@
+place-cache.json
+*.csv
+.env
+__pycache__/
+*.pyc
+タイムライン.json
